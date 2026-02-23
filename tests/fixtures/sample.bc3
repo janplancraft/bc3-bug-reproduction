@@ -1,0 +1,20 @@
+~V|RIB Spain|FIEBDC-3/2020\02102025|Presto 25.00||ANSI|
+~C|##|%||Proyecto de ejemplo|||1|
+~C|01|%|Capitulo 1|||1|
+~C|01.01||ud|Partida 1.1|150.00|020922|1|
+~C|01.02||ud|Partida 1.2|200.00|020922|1|
+~C|001010|h|CAPATAZ|29.11|020922|1|
+~C|001020|h|OFICIAL 1a|28.27|020922|1|
+~C|001030|h|PEON ORDINARIO|23.78|020922|1|
+~D|##|01\1.0\|
+~D|01|01.01\1.0\|01.02\1.0\|
+~D|01.01|001010\0.5\|001020\1.0\|001030\0.5\|
+~D|01.02|001010\0.3\|001020\0.8\|
+~T|01|Capitulo principal de obra|
+~T|01.01|Unidad de obra completa incluyendo materiales y mano de obra|
+~T|01.02|Segunda unidad de obra con diferentes rendimientos|
+~T|001010|Capataz con experiencia en obra civil|
+~T|001020|Oficial de primera categoria|
+~T|001030|Peon ordinario para trabajos auxiliares|
+~M|01.01\01|1\Planta baja\\10.00\5.00\\1\|2\Planta primera\\8.00\4.00\\1\|
+~M|01.02\01|1\Zona A\\20.00\3.00\\1\|
