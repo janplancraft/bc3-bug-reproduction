@@ -1,0 +1,12 @@
+~V|BugRepro|FIEBDC-3/2020|||
+~C|ROOT##||Root concept|100|250101|0|
+~C|ITEM.A|m2|Item with dot in code|30|250101|0|
+~C|WORKER.1a|h|Worker type A|20|250101|1|
+~C|WORKER2b|h|Worker type B|15|250101|1|
+~C|MAT01|kg|Material one|5|250101|3|
+~D|ROOT##|ITEM.A\1\2\|
+~D|ITEM.A|WORKER.1a\1\0.5\WORKER2b\1\0.3\MAT01\1\1.2\|
+~T|ITEM.A|Full description of item A with a dotted code.|
+~T|WORKER.1a|Worker type A full description.|
+~T|WORKER2b|Worker type B full description.|
+~T|MAT01|Material one full description.|
